@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "package": "rs.reader",
+  "source": "reader.rs",
+  "types": [
+    {"name":"Book","kind":"OWNED"},
+    {"name":"Shelf","kind":"OWNED"},
+    {"name":"Ticket","kind":"COPY"}
+  ],
+  "functions": [
+    {"name":"library","rust":"library","parameters":[],"result":{"type":"Shelf","mode":"MOVE"}},
+    {
+      "name":"at","rust":"at","receiver":{"type":"Shelf","mode":"MUT"},
+      "parameters":[{"type":"Int","mode":"COPY"}],
+      "result":{"type":"Book","mode":"MUT","from":0}
+    },
+    {
+      "name":"append","rust":"append","receiver":{"type":"Shelf","mode":"MUT"},
+      "parameters":[],"result":{"type":"Unit","mode":"COPY"}
+    },
+    {
+      "name":"advance","rust":"advance","receiver":{"type":"Book","mode":"MUT"},
+      "parameters":[{"type":"Int","mode":"COPY"}],"result":{"type":"Unit","mode":"COPY"}
+    },
+    {
+      "name":"pages","rust":"pages","receiver":{"type":"Book","mode":"READ"},
+      "parameters":[],"result":{"type":"Int","mode":"COPY"}
+    },
+    {"name":"stamp","rust":"stamp","parameters":[],"result":{"type":"Ticket","mode":"COPY"}},
+    {"name":"number","rust":"number","parameters":[{"type":"Ticket","mode":"COPY"}],"result":{"type":"Int","mode":"COPY"}}
+  ]
+}

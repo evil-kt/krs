@@ -1,0 +1,292 @@
+ordinal	source:utf16	name	category	platform	declaredType	signature	diagnostic	memberCall	jvm	krs	testSHA256
+0	commonMain/kotlin/Any.kt:349	kotlin.Any	class	expect		type-signature					
+1	commonMain/kotlin/ExceptionsH.kt:2807	kotlin.ArithmeticException	class	expect		type-signature					
+2	commonMain/kotlin/Array.kt:721	kotlin.Array	class	expect	T	type-signature		kotlin.arrayOf(*T)	"42\n"	"42\n"	9d66de828689042c6b6793827e27400b8fdccb42a853b9e81c7783c83b98652c
+3	commonMain/kotlin/ExceptionsH.kt:2448	kotlin.AssertionError	class	expect		type-signature					
+4	commonMain/kotlin/Boolean.kt:444	kotlin.Boolean	class	expect		type-signature		kotlin.io.println(Boolean)	"false\n"	"false\n"	e5f18a94934ff1e77e5b6dfddf6a863e7c07a0ce9f288a4140841d51f4e6b820
+5	commonMain/kotlin/Arrays.kt:17989	kotlin.BooleanArray	class	expect		type-signature		kotlin.booleanArrayOf(*Boolean)	"1\ntrue\n"	"1\ntrue\n"	b9b63782e3f1e081c34d4791b6e81deb4797e402e6db740dfdeeba70fb5cba9b
+6	commonMain/kotlin/annotations/Inference.kt:1816	kotlin.BuilderInference	annotation	common		type-lowering	Unsupported type kotlin.BuilderInference				
+7	commonMain/kotlin/Primitives.kt:428	kotlin.Byte	class	expect		type-signature		kotlin.io.println(Int)	"2\n"	"2\n"	e89763b07cb78705eb1ca6e977388c25e0f03dc8aa7388522749d8440e0b019a
+8	commonMain/kotlin/Arrays.kt:597	kotlin.ByteArray	class	expect		type-signature		kotlin.byteArrayOf(*Byte)	"1\n2\n"	"1\n2\n"	0da5e77d7687995891f010ebc552279ab7e93bbc6268e11f58b0d22ea75cf998
+9	commonMain/kotlin/Char.kt:426	kotlin.Char	class	expect		type-signature		kotlin.io.println(Int)	"65\n"	"65\n"	3af187a8cfb3efab77880b1a39a615f09ce58008dee78ffa63755684093546fd
+10	commonMain/kotlin/Arrays.kt:3075	kotlin.CharArray	class	expect		type-signature		kotlin.charArrayOf(*Char)	"1\nA\n"	"1\nA\n"	fd6f656956a496fd520bf593e3387e4cf7d644342c6d46335dd89f24ffe941e9
+11	commonMain/kotlin/ExceptionsH.kt:2314	kotlin.ClassCastException	class	expect		type-signature					
+12	commonMain/kotlin/ExceptionsH.kt:1537	kotlin.ConcurrentModificationException	class	expect		type-signature					
+13	commonMain/kotlin/annotations/ConsistentCopyVisibility.kt:3902	kotlin.ConsistentCopyVisibility	annotation	common		type-lowering	Unsupported type kotlin.ConsistentCopyVisibility				
+14	commonMain/kotlin/Annotations.kt:5970	kotlin.ContextFunctionTypeParams	annotation	common		type-lowering	Unsupported type kotlin.ContextFunctionTypeParams				
+15	commonMain/kotlin/util/DeepRecursive.kt:2957	kotlin.DeepRecursiveFunction	class	common	T,R	type-lowering	Unsupported type kotlin.DeepRecursiveFunction				
+16	commonMain/kotlin/util/DeepRecursive.kt:3961	kotlin.DeepRecursiveScope	sealed	common	T,R	type-lowering	Unsupported type kotlin.DeepRecursiveScope				
+17	commonMain/kotlin/Annotations.kt:1892	kotlin.Deprecated	annotation	common		type-lowering	Unsupported type kotlin.Deprecated				
+18	commonMain/kotlin/Annotations.kt:3340	kotlin.DeprecatedSinceKotlin	annotation	common		type-lowering	Unsupported type kotlin.DeprecatedSinceKotlin				
+19	commonMain/kotlin/Annotations.kt:4721	kotlin.DeprecationLevel	enum	common		type-signature					
+20	commonMain/kotlin/Primitives.kt:74158	kotlin.Double	class	expect		type-signature		kotlin.io.println(Int)	"1\n"	"1\n"	500b6fd3551a73ec30b5c370676b5f85be4c4a91db6edc30870d4afc9ba97922
+21	commonMain/kotlin/Arrays.kt:15493	kotlin.DoubleArray	class	expect		type-signature		kotlin.doubleArrayOf(*Double)	"1\n1.5\n"	"1\n1.5\n"	1eb848f2dbd1a8f7d2d9bec40c6b6135f8e4b9c9b239c3044fb60af1969b0c73
+22	commonMain/kotlin/Annotations.kt:8219	kotlin.DslMarker	annotation	common		type-lowering	Unsupported type kotlin.DslMarker				
+23	commonMain/kotlin/Enum.kt:451	kotlin.Enum	abstract	expect	E : Enum<E>	type-signature					
+24	commonMain/kotlin/annotations/EqualityBound.kt:1105	kotlin.EqualityBound	annotation	common		type-lowering	Unsupported type kotlin.EqualityBound				
+25	commonMain/kotlin/ExceptionsH.kt:252	kotlin.Error	class	expect		type-signature					
+26	commonMain/kotlin/ExceptionsH.kt:468	kotlin.Exception	class	expect		type-signature					
+27	commonMain/kotlin/annotations/ExperimentalCollectionLiteralsApi.kt:1516	kotlin.ExperimentalCollectionLiteralsApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+28	commonMain/kotlin/contextParameters/ExperimentalContextParameters.kt:878	kotlin.ExperimentalContextParameters	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+29	commonMain/kotlin/annotations/Multiplatform.kt:999	kotlin.ExperimentalMultiplatform	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+30	commonMain/kotlin/annotations/ExperimentalStdlibApi.kt:1271	kotlin.ExperimentalStdlibApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+31	commonMain/kotlin/annotations/OptIn.kt:6484	kotlin.ExperimentalSubclassOptIn	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+32	commonMain/kotlin/annotations/Unsigned.kt:1197	kotlin.ExperimentalUnsignedTypes	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+33	commonMain/kotlin/annotations/ExperimentalValueClassesApi.kt:993	kotlin.ExperimentalValueClassesApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+34	commonMain/kotlin/annotations/VersionOverloads.kt:972	kotlin.ExperimentalVersionOverloading	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+35	commonMain/kotlin/annotations/ConsistentCopyVisibility.kt:7582	kotlin.ExposedCopyVisibility	annotation	common		type-lowering	Unsupported type kotlin.ExposedCopyVisibility				
+36	commonMain/kotlin/Annotations.kt:5135	kotlin.ExtensionFunctionType	annotation	common		type-lowering	Unsupported type kotlin.ExtensionFunctionType				
+37	commonMain/kotlin/Primitives.kt:61493	kotlin.Float	class	expect		type-signature		kotlin.io.println(Int)	"1\n"	"1\n"	13880c78c1cd377d784c793f77d10baa333ce6ab327d9ace639ea0f29696d347
+38	commonMain/kotlin/Arrays.kt:13005	kotlin.FloatArray	class	expect		type-signature		kotlin.floatArrayOf(*Float)	"1\n1.5\n"	"1\n1.5\n"	7ed6c7af5fe851cc21ed13529148c1291e624d7ccbcfb73e18ae8d5031c918bf
+39	commonMain/kotlin/annotations/ReturnValue.kt:881	kotlin.IgnorableReturnValue	annotation	common		type-lowering	Unsupported type kotlin.IgnorableReturnValue				
+40	commonMain/kotlin/ExceptionsH.kt:915	kotlin.IllegalArgumentException	class	expect		type-signature					
+41	commonMain/kotlin/ExceptionsH.kt:1157	kotlin.IllegalStateException	class	expect		type-signature					
+42	commonMain/kotlin/ExceptionsH.kt:1396	kotlin.IndexOutOfBoundsException	class	expect		type-signature					
+43	commonMain/kotlin/Primitives.kt:29098	kotlin.Int	class	expect		type-signature		kotlin.io.println(Int)	"2\n"	"2\n"	0c7018cfb34ec7b807b835be843090dc72489464c6ebe3293683fa28ae39828d
+44	commonMain/kotlin/Arrays.kt:8053	kotlin.IntArray	class	expect		type-signature		kotlin.intArrayOf(*Int)	"1\n2\n"	"1\n2\n"	a8c9bff73b7efae4a408a3abfe5c875af858ee43d8c6b0bb79f379c29c3cd2ea
+45	commonMain/kotlin/annotations/VersionOverloads.kt:4306	kotlin.IntroducedAt	annotation	common		type-lowering	Unsupported type kotlin.IntroducedAt				
+46	commonMain/kotlin/util/KotlinVersion.kt:538	kotlin.KotlinVersion	class	common		type-signature					
+47	commonMain/kotlin/util/Lazy.kt:2062	kotlin.LazyThreadSafetyMode	enum	common		type-signature					
+48	commonMain/kotlin/Primitives.kt:45103	kotlin.Long	class	expect		type-signature		kotlin.io.println(Int)	"2\n"	"2\n"	68c9ea6e12410533809010fd53f113af6591207de00039279d6c40f332435999
+49	commonMain/kotlin/Arrays.kt:10525	kotlin.LongArray	class	expect		type-signature		kotlin.longArrayOf(*Long)	"1\n2\n"	"1\n2\n"	3f8c20524691584ce17b9ececadbfffcfe7aeee5010e0005a79526922df073b7
+50	commonMain/kotlin/annotations/ReturnValue.kt:1752	kotlin.MustUseReturnValues	annotation	common		type-lowering	Unsupported type kotlin.MustUseReturnValues				
+51	commonMain/kotlin/ExceptionsH.kt:2649	kotlin.NoSuchElementException	class	expect		type-signature					
+52	commonMain/kotlin/ExceptionsH.kt:3192	kotlin.NoWhenBranchMatchedException	class	expect		type-signature					
+53	commonMain/kotlin/util/Standard.kt:432	kotlin.NotImplementedError	class	common		type-signature					
+54	commonMain/kotlin/Nothing.kt:469	kotlin.Nothing	class	expect		type-lowering	Unsupported type kotlin.Nothing				
+55	commonMain/kotlin/ExceptionsH.kt:2178	kotlin.NullPointerException	class	expect		type-signature					
+56	commonMain/kotlin/Number.kt:332	kotlin.Number	abstract	expect		type-lowering	Unsupported type kotlin.Number				
+57	commonMain/kotlin/ExceptionsH.kt:2033	kotlin.NumberFormatException	class	expect		type-signature					
+58	commonMain/kotlin/annotations/OptIn.kt:5994	kotlin.OptIn	annotation	common		type-k2	This class can only be used as an annotation.				
+59	commonMain/kotlin/annotations/Multiplatform.kt:1852	kotlin.OptionalExpectation	annotation	common		type-lowering	Unsupported type kotlin.OptionalExpectation				
+60	commonMain/kotlin/annotations/Inference.kt:3053	kotlin.OverloadResolutionByLambdaReturnType	annotation	common		type-lowering	Unsupported type kotlin.OverloadResolutionByLambdaReturnType				
+61	commonMain/kotlin/util/Tuples.kt:874	kotlin.Pair	class	common	out A,out B	type-signature		kotlin.Pair.<init>(T,T)	"42\n"	"42\n"	3367777fc2afaa6d3822b9d01b77636f096fd9ff97ba73cfb9c7fafa3eda38e3
+62	commonMain/kotlin/Annotations.kt:6235	kotlin.ParameterName	annotation	common		type-lowering	Unsupported type kotlin.ParameterName				
+63	commonMain/kotlin/Annotations.kt:9238	kotlin.PublishedApi	annotation	common		type-lowering	Unsupported type kotlin.PublishedApi				
+64	commonMain/kotlin/Annotations.kt:4495	kotlin.ReplaceWith	annotation	common		type-lowering	Unsupported type kotlin.ReplaceWith				
+65	commonMain/kotlin/annotations/OptIn.kt:4393	kotlin.RequiresOptIn	annotation	common		type-k2	This class can only be used as an annotation.				
+66	commonMain/kotlin/util/Result.kt:637	kotlin.Result	class	common	out T	type-signature		kotlin.runCatching(Function0)	"true\n42\n"	"true\n42\n"	e77e1241b7249301cfd4695c81e30e742fb0c4f6637e6bd9712346eac641d96a
+67	commonMain/kotlin/ExceptionsH.kt:688	kotlin.RuntimeException	class	expect		type-signature					
+68	commonMain/kotlin/Primitives.kt:14833	kotlin.Short	class	expect		type-signature		kotlin.io.println(Int)	"2\n"	"2\n"	826ed784434dcc045ce0740b3d7ea9d45bc91b152d529dae5f51070db23022da
+69	commonMain/kotlin/Arrays.kt:5571	kotlin.ShortArray	class	expect		type-signature		kotlin.shortArrayOf(*Short)	"1\n2\n"	"1\n2\n"	04d1382c2322f09e4d24c3c313a41737ecdbb9df34f39d298ca85f7f1b555755
+70	commonMain/kotlin/Annotations.kt:7428	kotlin.SinceKotlin	annotation	common		type-lowering	Unsupported type kotlin.SinceKotlin				
+71	commonMain/kotlin/String.kt:411	kotlin.String	class	expect		type-signature		kotlin.io.println(Int)	"3\nA\n"	"3\nA\n"	1e16656fd0d4de045c44ba81582fdd8cca1159c3469a26635872490d1dfb4a7a
+72	commonMain/kotlin/annotations/OptIn.kt:8240	kotlin.SubclassOptInRequired	annotation	common		type-lowering	Unsupported type kotlin.SubclassOptInRequired				
+73	commonMain/kotlin/Annotations.kt:6655	kotlin.Suppress	annotation	common		type-k2	Unresolved reference 'Suppress'.				
+74	commonMain/kotlin/Throwable.kt:456	kotlin.Throwable	class	expect		type-signature					
+75	commonMain/kotlin/annotations/Throws.kt:764	kotlin.Throws	annotation	expect		type-lowering	Unsupported type kotlin.jvm.Throws				
+76	commonMain/kotlin/util/Tuples.kt:2202	kotlin.Triple	class	common	out A,out B,out C	type-signature		kotlin.Triple.<init>(T,T,T)	"42\n"	"42\n"	e99d3b66b1f625bad0ab44591c207b04b277ec4ab92b572cfc5062e795f83878
+77	commonMain/kotlin/UByte.kt:453	kotlin.UByte	class	common		type-signature		kotlin.io.println(Int)	"2\n"	"2\n"	14c3f698917254c4f1a440d3f9c66679dfb6feb1cd2f7fac177149352310e82a
+78	commonMain/kotlin/UByteArray.kt:452	kotlin.UByteArray	class	common		type-signature		kotlin.ubyteArrayOf(*UByte)	"1\n2\n"	"1\n2\n"	88209a3b211213195c583436b0e4c4e2678d4ad2f3b0d57400566fb0a91313f1
+79	commonMain/kotlin/UInt.kt:453	kotlin.UInt	class	common		type-signature		kotlin.io.println(Int)	"2\n"	"2\n"	d50d0ed36af7c25bb54b9b233f9c6b1d4222ba174e96da73fce73d4d787268c3
+80	commonMain/kotlin/UIntArray.kt:452	kotlin.UIntArray	class	common		type-signature		kotlin.uintArrayOf(*UInt)	"1\n2\n"	"1\n2\n"	c5afa069810ea272d7f19303aa9530374686f719df95c25373a54c399c56a8b1
+81	commonMain/kotlin/ULong.kt:453	kotlin.ULong	class	common		type-signature		kotlin.io.println(Int)	"2\n"	"2\n"	279c740b0eb49ef860845db8b9071a39e7d1c60d64663d25b723ec36fe9907bf
+82	commonMain/kotlin/ULongArray.kt:452	kotlin.ULongArray	class	common		type-signature		kotlin.ulongArrayOf(*ULong)	"1\n2\n"	"1\n2\n"	1db686eb4cf616e57ff7022dc026d3ded67807360fb2c092e75b7d4a3a4f04f7
+83	commonMain/kotlin/UShort.kt:453	kotlin.UShort	class	common		type-signature		kotlin.io.println(Int)	"2\n"	"2\n"	a2d359d36dce3d539cea537a7e5707fe8c34a8c9889f90ddd7346dafa41386e4
+84	commonMain/kotlin/UShortArray.kt:452	kotlin.UShortArray	class	common		type-signature		kotlin.ushortArrayOf(*UShort)	"1\n2\n"	"1\n2\n"	bf6fa48b1b13d6c4fb7889896b1dfdbb89c4acadfdca14d4e659225845b6e3b2
+85	commonMain/kotlin/ExceptionsH.kt:3683	kotlin.UninitializedPropertyAccessException	class	expect		type-signature					
+86	commonMain/kotlin/Annotations.kt:6819	kotlin.UnsafeVariance	annotation	common		type-lowering	Unsupported type kotlin.UnsafeVariance				
+87	commonMain/kotlin/ExceptionsH.kt:1786	kotlin.UnsupportedOperationException	class	expect		type-signature					
+88	commonMain/kotlin/annotations/WillBecomeValue.kt:2115	kotlin.WillBecomeValue	annotation	common		type-lowering	Unsupported type kotlin.WillBecomeValue				
+89	commonMain/kotlin/annotation/Annotations.kt:1407	kotlin.annotation.AnnotationRetention	enum	common		type-signature					
+90	commonMain/kotlin/annotation/Annotations.kt:422	kotlin.annotation.AnnotationTarget	enum	common		type-signature					
+91	commonMain/kotlin/annotation/Annotations.kt:3119	kotlin.annotation.MustBeDocumented	annotation	common		type-lowering	Unsupported type kotlin.annotation.MustBeDocumented				
+92	commonMain/kotlin/annotation/Annotations.kt:2835	kotlin.annotation.Repeatable	annotation	common		type-lowering	Unsupported type kotlin.annotation.Repeatable				
+93	commonMain/kotlin/annotation/Annotations.kt:2580	kotlin.annotation.Retention	annotation	common		type-lowering	Unsupported type kotlin.annotation.Retention				
+94	commonMain/kotlin/annotation/Annotations.kt:2232	kotlin.annotation.Target	annotation	common		type-lowering	Unsupported type kotlin.annotation.Target				
+95	commonMain/kotlin/collections/AbstractCollection.kt:505	kotlin.collections.AbstractCollection	abstract	common	out E	type-signature					
+96	commonMain/kotlin/collections/AbstractIterator.kt:1284	kotlin.collections.AbstractIterator	abstract	common	T	type-lowering	Unsupported type kotlin.collections.AbstractIterator				
+97	commonMain/kotlin/collections/AbstractList.kt:651	kotlin.collections.AbstractList	abstract	common	out E	type-signature					
+98	commonMain/kotlin/collections/AbstractMap.kt:694	kotlin.collections.AbstractMap	abstract	common	K,out V	type-signature					
+99	commonMain/kotlin/collections/AbstractMutableCollection.kt:485	kotlin.collections.AbstractMutableCollection	abstract	expect	E	type-signature					
+100	commonMain/kotlin/collections/AbstractMutableList.kt:447	kotlin.collections.AbstractMutableList	abstract	expect	E	type-signature					
+101	commonMain/kotlin/collections/AbstractMutableMap.kt:650	kotlin.collections.AbstractMutableMap	abstract	expect	K,V	type-signature					
+102	commonMain/kotlin/collections/AbstractMutableSet.kt:464	kotlin.collections.AbstractMutableSet	abstract	expect	E	type-signature					
+103	commonMain/kotlin/collections/AbstractSet.kt:580	kotlin.collections.AbstractSet	abstract	common	out E	type-signature					
+104	commonMain/kotlin/collections/ArrayDeque.kt:606	kotlin.collections.ArrayDeque	class	common	E	type-signature					
+105	commonMain/kotlin/collections/ArrayList.kt:2526	kotlin.collections.ArrayList	class	expect	E	type-signature		java.util.ArrayList.<init>()	"1\n"	"1\n"	20e6351079b6d527abba0facbb625d6f8f4c9056eb02a624cb16af917a600e64
+106	commonMain/kotlin/collections/PrimitiveIterators.kt:11171	kotlin.collections.BooleanIterator	abstract	common		type-signature					
+107	commonMain/kotlin/collections/PrimitiveIterators.kt:1468	kotlin.collections.ByteIterator	abstract	common		type-signature					
+108	commonMain/kotlin/collections/PrimitiveIterators.kt:2842	kotlin.collections.CharIterator	abstract	common		type-signature					
+109	commonMain/kotlin/collections/PrimitiveIterators.kt:9739	kotlin.collections.DoubleIterator	abstract	common		type-signature					
+110	commonMain/kotlin/collections/PrimitiveIterators.kt:8331	kotlin.collections.FloatIterator	abstract	common		type-signature					
+111	commonMain/kotlin/collections/HashMap.kt:4368	kotlin.collections.HashMap	class	expect	K,V	type-signature		java.util.HashMap.<init>()	"42\n"	"42\n"	e416088d7d738830a36dae263c23bcc744d5f66e1f790ab48a7bcb7b040495d3
+112	commonMain/kotlin/collections/HashSet.kt:4197	kotlin.collections.HashSet	class	expect	E	type-signature		java.util.HashSet.<init>()	"true\nfalse\n"	"true\nfalse\n"	7fe37bb84e3e45652dbc7a9078d4f2b904f2e73bff4737eff0a82c64d1beb5bf
+113	commonMain/kotlin/collections/IndexedValue.kt:500	kotlin.collections.IndexedValue	class	common	out T	type-signature					
+114	commonMain/kotlin/collections/PrimitiveIterators.kt:5584	kotlin.collections.IntIterator	abstract	common		type-signature					
+115	commonMain/kotlin/collections/LinkedHashMap.kt:4780	kotlin.collections.LinkedHashMap	class	expect	K,V	type-signature		java.util.LinkedHashMap.<init>()	"42\n"	"42\n"	e248c2afa08a111fc728b59bb56fc007caccfd2501adf81e1255ea3ea9f7925b
+116	commonMain/kotlin/collections/LinkedHashSet.kt:4613	kotlin.collections.LinkedHashSet	class	expect	E	type-signature		java.util.LinkedHashSet.<init>()	"true\nfalse\n"	"true\nfalse\n"	8e5de15bc156961c6f633c9d8bf46f75b50dddb6c14b3e5fabffdfee15815c35
+117	commonMain/kotlin/collections/PrimitiveIterators.kt:6946	kotlin.collections.LongIterator	abstract	common		type-signature					
+118	commonMain/kotlin/collections/PrimitiveIterators.kt:4224	kotlin.collections.ShortIterator	abstract	common		type-signature					
+119	commonMain/kotlin/concurrent/Volatile.kt:1310	kotlin.concurrent.Volatile	annotation	expect		type-lowering	Unsupported type kotlin.jvm.Volatile				
+120	commonMain/kotlin/concurrent/atomics/AtomicArrays.common.kt:23567	kotlin.concurrent.atomics.AtomicArray	class	expect	T	type-ownership	Reference CAS requires stable identity and a proven lifetime for every reader				
+121	commonMain/kotlin/concurrent/atomics/Atomics.common.kt:18189	kotlin.concurrent.atomics.AtomicBoolean	class	expect		type-signature					
+122	commonMain/kotlin/concurrent/atomics/Atomics.common.kt:1385	kotlin.concurrent.atomics.AtomicInt	class	expect		type-signature		kotlin.concurrent.atomics.AtomicInt.<init>(Int)	"42\n"	"42\n"	8b8110498db3ddd7fdb5a6f7273ccd205ca40f7c2a6f5601edfe7fde34cd5074
+123	commonMain/kotlin/concurrent/atomics/AtomicArrays.common.kt:1346	kotlin.concurrent.atomics.AtomicIntArray	class	expect		type-signature		kotlin.concurrent.atomics.AtomicIntArray(Int,Function1)	"42\n"	"42\n"	d045c28096b5a1381e4702e7b9a2991e0046958f26de0c055df21337a29dc41a
+124	commonMain/kotlin/concurrent/atomics/Atomics.common.kt:9776	kotlin.concurrent.atomics.AtomicLong	class	expect		type-signature		kotlin.concurrent.atomics.AtomicLong.<init>(Long)	"42\n"	"42\n"	80f08cbc66640220a6651340b8ebbe9c31d116499fdad9b7f81bfb92d65a04e9
+125	commonMain/kotlin/concurrent/atomics/AtomicArrays.common.kt:12410	kotlin.concurrent.atomics.AtomicLongArray	class	expect		type-signature		kotlin.concurrent.atomics.AtomicLongArray(Int,Function1)	"42\n"	"42\n"	9d407fc76ffde848fea50abe18684ef8ca179c3b9aa99d59e40893701987a483
+126	commonMain/kotlin/concurrent/atomics/Atomics.common.kt:21093	kotlin.concurrent.atomics.AtomicReference	class	expect	T	type-ownership	Reference CAS requires stable identity and a proven lifetime for every reader				
+127	commonMain/kotlin/concurrent/atomics/ExperimentalAtomicApi.kt:1224	kotlin.concurrent.atomics.ExperimentalAtomicApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+128	commonMain/kotlin/contracts/ContractBuilder.kt:875	kotlin.contracts.ExperimentalContracts	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+129	commonMain/kotlin/contracts/ContractBuilder.kt:1507	kotlin.contracts.ExperimentalExtendedContracts	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+130	commonMain/kotlin/contracts/ContractBuilder.kt:8319	kotlin.contracts.InvocationKind	enum	common		type-signature					
+131	commonMain/kotlin/coroutines/CoroutineContextImpl.kt:544	kotlin.coroutines.AbstractCoroutineContextElement	abstract	common		type-lowering	Unsupported type kotlin.coroutines.AbstractCoroutineContextElement				
+132	commonMain/kotlin/coroutines/CoroutineContextImpl.kt:2827	kotlin.coroutines.AbstractCoroutineContextKey	abstract	common	B : Element,E : B	type-lowering	Unsupported type kotlin.coroutines.AbstractCoroutineContextKey				
+133	commonMain/kotlin/coroutines/ExperimentalStdlibCoroutineSupportApi.kt:1053	kotlin.coroutines.ExperimentalStdlibCoroutineSupportApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+134	commonMain/kotlin/coroutines/Continuation.kt:1293	kotlin.coroutines.RestrictsSuspension	annotation	common		type-lowering	Unsupported type kotlin.coroutines.RestrictsSuspension				
+135	commonMain/kotlin/coroutines/cancellation/CancellationExceptionH.kt:456	kotlin.coroutines.cancellation.CancellationException	class	expect		type-signature					
+136	commonMain/kotlin/experimental/ExpectRefinement.kt:2345	kotlin.experimental.ExpectRefinement	annotation	common		type-lowering	Unsupported type kotlin.experimental.ExpectRefinement				
+137	commonMain/kotlin/experimental/ExperimentalNativeApi.kt:1659	kotlin.experimental.ExperimentalNativeApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+138	commonMain/kotlin/experimental/ExperimentalObjCEnum.kt:1009	kotlin.experimental.ExperimentalObjCEnum	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+139	commonMain/kotlin/experimental/ExperimentalObjCName.kt:495	kotlin.experimental.ExperimentalObjCName	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+140	commonMain/kotlin/experimental/ExperimentalObjCRefinement.kt:491	kotlin.experimental.ExperimentalObjCRefinement	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+141	commonMain/kotlin/experimental/inferenceMarker.kt:812	kotlin.experimental.ExperimentalTypeInference	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+142	commonMain/kotlin/io/encoding/Base64.kt:3543	kotlin.io.encoding.Base64	class	common		type-signature					
+143	commonMain/kotlin/io/encoding/ExperimentalEncodingApi.kt:1253	kotlin.io.encoding.ExperimentalEncodingApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+144	commonMain/kotlin/JsAnnotationsH.kt:8214	kotlin.js.ExperimentalJsCollectionsApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+145	commonMain/kotlin/JsAnnotationsH.kt:2644	kotlin.js.ExperimentalJsExport	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+146	commonMain/kotlin/JsAnnotationsH.kt:1678	kotlin.js.ExperimentalJsFileName	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+147	commonMain/kotlin/JsAnnotationsH.kt:10026	kotlin.js.ExperimentalJsNoRuntime	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+148	commonMain/kotlin/JsAnnotationsH.kt:7477	kotlin.js.ExperimentalJsReflectionCreateInstance	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+149	commonMain/kotlin/JsAnnotationsH.kt:3204	kotlin.js.ExperimentalJsStatic	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+150	commonMain/kotlin/JsAnnotationsH.kt:4630	kotlin.js.JsExport	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+151	commonMain/kotlin/JsAnnotationsH.kt:2078	kotlin.js.JsFileName	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+152	commonMain/kotlin/JsAnnotationsH.kt:720	kotlin.js.JsName	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+153	commonMain/kotlin/JsAnnotationsH.kt:10609	kotlin.js.JsNoRuntime	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+154	commonMain/kotlin/JsAnnotationsH.kt:9398	kotlin.js.JsStatic	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+155	commonMain/kotlin/JsAnnotationsH.kt:1108	kotlin.js.JsSymbol	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+156	commonMain/kotlin/JvmAnnotationsH.kt:3118	kotlin.jvm.ImplicitlyActualizedByJvmDeclaration	annotation	expect		type-lowering	Unsupported type kotlin.jvm.ImplicitlyActualizedByJvmDeclaration				
+157	commonMain/kotlin/JvmAnnotationsH.kt:11190	kotlin.jvm.JvmExposeBoxed	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmExposeBoxed				
+158	commonMain/kotlin/JvmAnnotationsH.kt:3514	kotlin.jvm.JvmField	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmField				
+159	commonMain/kotlin/JvmAnnotationsH.kt:5558	kotlin.jvm.JvmInline	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmInline				
+160	commonMain/kotlin/JvmAnnotationsH.kt:2050	kotlin.jvm.JvmMultifileClass	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmMultifileClass				
+161	commonMain/kotlin/JvmAnnotationsH.kt:1699	kotlin.jvm.JvmName	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmName				
+162	commonMain/kotlin/JvmAnnotationsH.kt:730	kotlin.jvm.JvmOverloads	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmOverloads				
+163	commonMain/kotlin/JvmAnnotationsH.kt:5791	kotlin.jvm.JvmRecord	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmRecord				
+164	commonMain/kotlin/JvmAnnotationsH.kt:10000	kotlin.jvm.JvmSerializableLambda	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmSerializableLambda				
+165	commonMain/kotlin/JvmAnnotationsH.kt:1240	kotlin.jvm.JvmStatic	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmStatic				
+166	commonMain/kotlin/JvmAnnotationsH.kt:4822	kotlin.jvm.JvmSuppressWildcards	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmSuppressWildcards				
+167	commonMain/kotlin/JvmAnnotationsH.kt:4192	kotlin.jvm.JvmSynthetic	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmSynthetic				
+168	commonMain/kotlin/JvmAnnotationsH.kt:5202	kotlin.jvm.JvmWildcard	annotation	expect		type-lowering	Unsupported type kotlin.jvm.JvmWildcard				
+169	commonMain/kotlin/JvmAnnotationsH.kt:8168	kotlin.jvm.Strictfp	annotation	expect		type-lowering	Unsupported type kotlin.jvm.Strictfp				
+170	commonMain/kotlin/JvmAnnotationsH.kt:9513	kotlin.jvm.Synchronized	annotation	expect		type-lowering	Unsupported type kotlin.jvm.Synchronized				
+171	commonMain/kotlin/JvmAnnotationsH.kt:7775	kotlin.jvm.Transient	annotation	expect		type-lowering	Unsupported type kotlin.jvm.Transient				
+172	commonMain/kotlin/JvmAnnotationsH.kt:6941	kotlin.jvm.Volatile	annotation	expect		type-lowering	Unsupported type kotlin.jvm.Volatile				
+173	commonMain/kotlin/annotations/NativeAnnotations.kt:854	kotlin.native.CName	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+174	commonMain/kotlin/annotations/NativeAnnotations.kt:1997	kotlin.native.FreezingIsDeprecated	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+175	commonMain/kotlin/annotations/NativeAnnotations.kt:5455	kotlin.native.HiddenFromObjC	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+176	commonMain/kotlin/annotations/NativeAnnotations.kt:5063	kotlin.native.HidesFromObjC	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+177	commonMain/kotlin/annotations/NativeAnnotations.kt:3660	kotlin.native.ObjCEnum	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+178	commonMain/kotlin/annotations/NativeAnnotations.kt:2625	kotlin.native.ObjCName	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+179	commonMain/kotlin/annotations/NativeAnnotations.kt:6407	kotlin.native.RefinesInSwift	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+180	commonMain/kotlin/annotations/NativeAnnotations.kt:7064	kotlin.native.ShouldRefineInSwift	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+181	commonMain/kotlin/annotations/NativeConcurrentAnnotations.kt:1290	kotlin.native.concurrent.SharedImmutable	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+182	commonMain/kotlin/annotations/NativeConcurrentAnnotations.kt:810	kotlin.native.concurrent.ThreadLocal	annotation	expect		type-k2	Declaration annotated with '@OptionalExpectation' can only be used inside an annotation entry.				
+183	commonMain/kotlin/properties/ObservableProperty.kt:480	kotlin.properties.ObservableProperty	abstract	common	V	type-lowering	Unsupported type kotlin.properties.ObservableProperty				
+184	commonMain/kotlin/random/Random.kt:696	kotlin.random.Random	abstract	common		type-signature		kotlin.random.Random(Int)	"2615433874\n5\n"	"2615433874\n5\n"	bba32ae8ef61613a86388b71902ea190e98d2979e19dca073e9d334e120c8a73
+185	commonMain/kotlin/ranges/Progressions.kt:974	kotlin.ranges.CharProgression	class	common		type-signature		kotlin.ranges.downTo(Char,Char)	"A\n"	"A\n"	e053c48d3f2ec3570f154f72083cb9642e948f5ccc440842c6491966588e1fb1
+186	commonMain/kotlin/ranges/PrimitiveRanges.kt:655	kotlin.ranges.CharRange	class	common		type-signature		kotlin.Char.rangeTo(Char,Char)	"true\n"	"true\n"	68e6f08803283329a5ee0dc29a5cd89bb4b6b64a87f6e53fdbb51c00eb79806f
+187	commonMain/kotlin/ranges/Progressions.kt:3994	kotlin.ranges.IntProgression	class	common		type-signature		kotlin.ranges.downTo(Int,Int)	"2\n"	"2\n"	a59bf261ed656685d070db3e7362c47650d9f7a9a1323606e3221bceb411193f
+188	commonMain/kotlin/ranges/PrimitiveRanges.kt:2552	kotlin.ranges.IntRange	class	common		type-signature		kotlin.Int.rangeTo(Int,Int)	"true\n"	"true\n"	74d2b8527912f17a90951bf35a3268ffee31cf79fbadd1ad6be1142728e4a574
+189	commonMain/kotlin/ranges/Progressions.kt:6970	kotlin.ranges.LongProgression	class	common		type-signature		kotlin.ranges.downTo(Long,Long)	"2\n"	"2\n"	cc7f09edb3ae4a60e0b79c8ebd1d422f24864d83036426014267a1f2dfda7e2c
+190	commonMain/kotlin/ranges/PrimitiveRanges.kt:4419	kotlin.ranges.LongRange	class	common		type-signature		kotlin.Long.rangeTo(Long,Long)	"true\n"	"true\n"	67a17326ae4bfa9f731db7d085af5cc32c001fc45021c75d5c2d8285aed786da
+191	commonMain/kotlin/UIntRange.kt:2858	kotlin.ranges.UIntProgression	class	common		type-signature		kotlin.ranges.downTo(UInt,UInt)	"2\n"	"2\n"	077bd15d8468aecf2f1e37f4ea794f41b4e0bb28080345b8d9d131afd1160fb3
+192	commonMain/kotlin/UIntRange.kt:680	kotlin.ranges.UIntRange	class	common		type-signature		kotlin.UInt.rangeTo(UInt,UInt)	"true\n"	"true\n"	f0678917974943a7a00a72c84c9d57c1b7cd7c3b60b2192384a0a015145aa395
+193	commonMain/kotlin/ULongRange.kt:2881	kotlin.ranges.ULongProgression	class	common		type-signature		kotlin.ranges.downTo(ULong,ULong)	"2\n"	"2\n"	fb8755316dd0b8cb960575326e4212d04be0a60e104a7d55230e0163a2f7cc26
+194	commonMain/kotlin/ULongRange.kt:684	kotlin.ranges.ULongRange	class	common		type-signature		kotlin.ULong.rangeTo(ULong,ULong)	"true\n"	"true\n"	c2c425d1c01ae8befe568e0ebf0e3e21347803994dbd46eec40b5c3b5856bb7f
+195	commonMain/kotlin/reflect/KTypeProjection.kt:876	kotlin.reflect.KTypeProjection	class	common		type-signature					
+196	commonMain/kotlin/reflect/KVariance.kt:671	kotlin.reflect.KVariance	enum	common		type-signature					
+197	commonMain/kotlin/collections/SequenceBuilder.kt:2955	kotlin.sequences.SequenceScope	abstract	common	in T	type-lowering	Unsupported type kotlin.sequences.SequenceScope				
+198	commonMain/kotlin/text/CharCategory.kt:359	kotlin.text.CharCategory	enum	expect		type-signature		kotlin.io.println(Int)	"2\n"	"2\n"	1fb39d1fc0fc5b81a5cf1e1cfb9e25d264c110b1d3259b4698c9cbf73e1da04e
+199	commonMain/kotlin/text/CharacterCodingException.kt:361	kotlin.text.CharacterCodingException	class	expect		type-signature					
+200	commonMain/kotlin/text/HexFormat.kt:1798	kotlin.text.HexFormat	class	common		type-signature		kotlin.text.HexFormat.Companion.Default(Companion)	"000000ff\n"	"000000ff\n"	bee18ec5cc849c0b99bd2c39a753241b1028b078aa46f9f081b2a72325112ff9
+201	commonMain/kotlin/TextH.kt:11535	kotlin.text.MatchGroup	class	expect		type-rustc	E0425: cannot find type `__KrsMatch` in this scope				
+202	commonMain/kotlin/TextH.kt:584	kotlin.text.Regex	class	expect		type-signature					
+203	commonMain/kotlin/TextH.kt:11929	kotlin.text.RegexOption	enum	expect		type-signature					
+204	commonMain/kotlin/text/StringBuilder.kt:541	kotlin.text.StringBuilder	class	expect		type-signature		java.lang.StringBuilder.<init>()	"2\nA7\n"	"2\nA7\n"	8e5816caffb22778f41bab8b001d8f6b347277506f608a4edb4869bbaa04011e
+205	commonMain/kotlin/text/unicode/CodePoint.kt:2901	kotlin.text.unicode.CodePoint	class	common		type-signature		kotlin.text.unicode.CodePoint.<init>(Int)	"128512\n2\ntrue\n"	"128512\n2\ntrue\n"	49cc18ab878e4d25f994b9f6763753927eac3bd7ea416af5b3dd958af09b36ad
+206	commonMain/kotlin/text/unicode/CodePointRange.kt:2853	kotlin.text.unicode.CodePointProgression	class	common		type-signature					
+207	commonMain/kotlin/text/unicode/CodePointRange.kt:697	kotlin.text.unicode.CodePointRange	class	common		type-signature					
+208	commonMain/kotlin/text/unicode/ExperimentalUnicodeApi.kt:1134	kotlin.text.unicode.ExperimentalUnicodeApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+209	commonMain/kotlin/time/TimeSources.kt:4971	kotlin.time.AbstractDoubleTimeSource	abstract	common		type-lowering	Unsupported type kotlin.time.AbstractDoubleTimeSource				
+210	commonMain/kotlin/time/TimeSources.kt:1175	kotlin.time.AbstractLongTimeSource	abstract	common		type-lowering	Unsupported type kotlin.time.AbstractLongTimeSource				
+211	commonMain/kotlin/time/Duration.kt:1434	kotlin.time.Duration	class	common		type-signature		kotlin.time.toDuration(Int,DurationUnit)	"2000\n"	"2000\n"	afd07cb892936cd200a3da14280da291493a336edd8896925999744d36d9a6c7
+212	commonMain/kotlin/time/DurationUnit.kt:588	kotlin.time.DurationUnit	enum	expect		type-signature		kotlin.io.println(Long)	"60\n"	"60\n"	dd2b8a8b435d87e0b8e5b657c1a4aaf4d10abf877de03c9d13fd1234080b4c15
+213	commonMain/kotlin/time/ExperimentalTime.kt:1277	kotlin.time.ExperimentalTime	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+214	commonMain/kotlin/time/Instant.kt:4728	kotlin.time.Instant	class	common		type-signature		kotlin.time.Instant.Companion.DISTANT_PAST(Companion)	"true\n"	"true\n"	a21b5b815e861e017d47210db8f4a6ec4d961d6e25e177650542a1d0f83c2dcb
+215	commonMain/kotlin/time/TimeSources.kt:7929	kotlin.time.TestTimeSource	class	common		type-signature					
+216	commonMain/kotlin/time/measureTime.kt:2355	kotlin.time.TimedValue	class	common	T	type-signature		kotlin.time.measureTimedValue(Function0)	"42\ntrue\n"	"42\ntrue\n"	d02a5ec184f17c721279bed7f6f4cf09e753bc7f65798bb8f0e29e73e0776229
+217	commonMain/kotlin/uuid/ExperimentalUuidApi.kt:1153	kotlin.uuid.ExperimentalUuidApi	annotation	common		type-k2	This class can only be used as an annotation or as an argument to '@OptIn'.				
+218	commonMain/kotlin/uuid/Uuid.kt:2485	kotlin.uuid.Uuid	class	common		type-signature					
+4707	commonMain/kotlin/Annotation.kt:465	kotlin.Annotation	interface	expect		type-lowering	Unsupported type kotlin.Annotation				
+4708	commonMain/kotlin/AutoCloseable.kt:773	kotlin.AutoCloseable	interface	expect		type-signature					
+4709	commonMain/kotlin/CharSequence.kt:311	kotlin.CharSequence	interface	expect		type-signature		kotlin.io.println(Char)	"b\n"	"b\n"	02e628c7415672172de6ff9ebfbccbaae46a05d6c707a4edb7b85c054fc71c2d
+4710	commonMain/kotlin/Comparable.kt:359	kotlin.Comparable	interface	expect	in T	type-lowering	Unsupported type kotlin.Comparable				
+4711	commonMain/kotlin/Comparator.kt:361	kotlin.Comparator	interface	expect	T	type-signature		kotlin.Int.minus(Int,Int)	"2\n"	"2\n"	746accb0832a91b279cccdfabcab33da4e6cd16584d9c042ba9c3e8a8c842e2e
+4712	commonMain/kotlin/Function.kt:438	kotlin.Function	interface	common	out R	type-lowering	Unsupported type kotlin.Function				
+4713	commonMain/kotlin/util/Lazy.kt:614	kotlin.Lazy	interface	common	out T	type-lowering	Unsupported type kotlin.Lazy				
+4714	commonMain/kotlin/Collections.kt:2810	kotlin.collections.Collection	interface	expect	out E	type-signature		kotlin.collections.listOf(*T)	"2\n"	"2\n"	3808835d1e8805dc97d3e98d6d79beca7ee32bade3ab5decb95f539ca868778f
+4715	commonMain/kotlin/collections/Grouping.kt:1064	kotlin.collections.Grouping	interface	common	T,out K	type-signature					
+4716	commonMain/kotlin/Collections.kt:490	kotlin.collections.Iterable	interface	expect	out T	type-signature		kotlin.collections.listOf(*T)	"6\n"	"6\n"	c052e7d2d2496b272dd88853450d5b31f6cb10434a657ed3ccd1ff98c007aa36
+4717	commonMain/kotlin/Iterator.kt:420	kotlin.collections.Iterator	interface	expect	out T	type-signature					
+4718	commonMain/kotlin/Collections.kt:10049	kotlin.collections.List	interface	expect	out E	type-signature		kotlin.collections.listOf(*T)	"3\n"	"3\n"	668220f6990e23223882cf23ed37f3f2e4936409602d8814c965b36c3dad7a8e
+4719	commonMain/kotlin/Iterator.kt:1370	kotlin.collections.ListIterator	interface	expect	out T	type-signature					
+4720	commonMain/kotlin/Collections.kt:25858	kotlin.collections.Map	interface	expect	K,out V	type-signature		kotlin.collections.mapOf(Pair)	"3\n"	"3\n"	6f0c702b73eab005571cfde1b9bd4ac28e3a58a10dfcea22ef4ea91ccee9151d
+4721	commonMain/kotlin/Collections.kt:5471	kotlin.collections.MutableCollection	interface	expect	E	type-signature		kotlin.collections.mutableListOf(*T)	"true\n2\n"	"true\n2\n"	9d2346b594ea9d27d5e9ce2959af80d973a679d6eeeaa06b49f2da4bb2af89ef
+4722	commonMain/kotlin/Collections.kt:948	kotlin.collections.MutableIterable	interface	expect	out T	type-signature					
+4723	commonMain/kotlin/Iterator.kt:908	kotlin.collections.MutableIterator	interface	expect	out T	type-signature					
+4724	commonMain/kotlin/Collections.kt:14187	kotlin.collections.MutableList	interface	expect	E	type-signature		kotlin.collections.mutableListOf(*T)	"2\n"	"2\n"	b2cdd7c0a2a12b039aa2719cc8afbbf3e2d96933a5fd2e191d97cde375cf0f56
+4725	commonMain/kotlin/Iterator.kt:2544	kotlin.collections.MutableListIterator	interface	expect	T	type-signature					
+4726	commonMain/kotlin/Collections.kt:30550	kotlin.collections.MutableMap	interface	expect	K,V	type-signature		kotlin.collections.mutableMapOf(*Pair)	"42\n"	"42\n"	83364f93df208b3cfe87b87b78bf5715d14581629e6e0730fe041ce091fbd954
+4727	commonMain/kotlin/Collections.kt:21862	kotlin.collections.MutableSet	interface	expect	E	type-signature		kotlin.collections.mutableSetOf(*T)	"false\ntrue\n"	"false\ntrue\n"	415e67b496d8413db3779ea8cebaaf4d0b4d9fd303fcbc24e606726627b35749
+4728	commonMain/kotlin/collections/CollectionsH.kt:362	kotlin.collections.RandomAccess	interface	expect		type-lowering	Unsupported type java.util.RandomAccess				
+4729	commonMain/kotlin/Collections.kt:20704	kotlin.collections.Set	interface	expect	out E	type-signature		kotlin.collections.setOf(*T)	"2\n"	"2\n"	2398b6190bdfef51136b89151a351c9b584db40408dfc1e3df905d9124d023cd
+4730	commonMain/kotlin/contracts/Effect.kt:2920	kotlin.contracts.CallsInPlace	interface	common		type-lowering	Unsupported type kotlin.contracts.CallsInPlace				
+4731	commonMain/kotlin/contracts/Effect.kt:1072	kotlin.contracts.ConditionalEffect	interface	common		type-lowering	Unsupported type kotlin.contracts.ConditionalEffect				
+4732	commonMain/kotlin/contracts/ContractBuilder.kt:1899	kotlin.contracts.ContractBuilder	interface	common		type-lowering	Unsupported type kotlin.contracts.ContractBuilder				
+4733	commonMain/kotlin/contracts/Effect.kt:723	kotlin.contracts.Effect	interface	common		type-lowering	Unsupported type kotlin.contracts.Effect				
+4734	commonMain/kotlin/contracts/Effect.kt:3206	kotlin.contracts.HoldsIn	interface	common		type-lowering	Unsupported type kotlin.contracts.HoldsIn				
+4735	commonMain/kotlin/contracts/Effect.kt:2213	kotlin.contracts.Returns	interface	common		type-lowering	Unsupported type kotlin.contracts.Returns				
+4736	commonMain/kotlin/contracts/Effect.kt:2451	kotlin.contracts.ReturnsNotNull	interface	common		type-lowering	Unsupported type kotlin.contracts.ReturnsNotNull				
+4737	commonMain/kotlin/contracts/Effect.kt:1319	kotlin.contracts.SimpleEffect	interface	common		type-lowering	Unsupported type kotlin.contracts.SimpleEffect				
+4738	commonMain/kotlin/coroutines/Continuation.kt:481	kotlin.coroutines.Continuation	interface	common	in T	type-ownership	A stored continuation needs a unique resumption and cancellation contract				
+4739	commonMain/kotlin/coroutines/ContinuationInterceptor.kt:1025	kotlin.coroutines.ContinuationInterceptor	interface	common		type-ownership	A stored continuation needs a unique resumption and cancellation contract				
+4740	commonMain/kotlin/coroutines/CoroutineContext.kt:469	kotlin.coroutines.CoroutineContext	interface	common		type-signature					
+4741	commonMain/kotlin/coroutines/debug/StackTraceRecoverable.kt:3339	kotlin.coroutines.debug.StackTraceRecoverable	interface	common	T	type-k2	Type argument is not within its bounds: type parameter 'T (of interface StackTraceRecoverable<T : Throwable, StackTraceRecoverable<T>>)' must be subtype of 'Throwable & StackTraceRecoverable<Int>', but actual: 'Int'.				
+4742	commonMain/kotlin/enums/EnumEntries.kt:1192	kotlin.enums.EnumEntries	interface	common	E : Enum<E>	type-signature					
+4743	commonMain/kotlin/properties/Interfaces.kt:2519	kotlin.properties.PropertyDelegateProvider	interface	common	in T,out D	type-lowering	Unsupported type kotlin.properties.PropertyDelegateProvider				
+4744	commonMain/kotlin/properties/Interfaces.kt:668	kotlin.properties.ReadOnlyProperty	interface	common	in T,out V	type-lowering	Unsupported type kotlin.properties.ReadOnlyProperty				
+4745	commonMain/kotlin/properties/Interfaces.kt:1405	kotlin.properties.ReadWriteProperty	interface	common	in T,V	type-lowering	Unsupported type kotlin.properties.ReadWriteProperty				
+4746	commonMain/kotlin/ranges/Ranges.kt:3252	kotlin.ranges.ClosedFloatingPointRange	interface	common	T : Comparable<T>	type-signature					
+4747	commonMain/kotlin/ranges/Range.kt:714	kotlin.ranges.ClosedRange	interface	common	T : Comparable<T>	type-signature					
+4748	commonMain/kotlin/ranges/Range.kt:2024	kotlin.ranges.OpenEndRange	interface	common	T : Comparable<T>	type-signature					
+4749	commonMain/kotlin/reflect/KCallable.kt:411	kotlin.reflect.KCallable	interface	expect	out R	type-contract	Dynamic member access requires a statically known receiver and signature				
+4750	commonMain/kotlin/reflect/KClass.kt:608	kotlin.reflect.KClass	interface	expect	T : Any	type-signature		kotlin.io.println(Any)	"Int\nkotlin.Int\n"	"Int\nkotlin.Int\n"	993bf7e910aa4e87f7c4a7a75324b3fecfe80957f575f108060f355d250ddc1d
+4751	commonMain/kotlin/reflect/KClassifier.kt:413	kotlin.reflect.KClassifier	interface	common		type-signature					
+4752	commonMain/kotlin/reflect/KFunction.kt:358	kotlin.reflect.KFunction	interface	expect	out R	type-contract	Dynamic member access requires a statically known receiver and signature				
+4753	commonMain/kotlin/reflect/KProperty.kt:772	kotlin.reflect.KMutableProperty	interface	expect	V	type-contract	Dynamic member access requires a statically known receiver and signature				
+4754	commonMain/kotlin/reflect/KProperty.kt:1258	kotlin.reflect.KMutableProperty0	interface	expect	V	type-signature					
+4755	commonMain/kotlin/reflect/KProperty.kt:2303	kotlin.reflect.KMutableProperty1	interface	expect	T,V	type-contract	Dynamic member access requires a statically known receiver and signature				
+4756	commonMain/kotlin/reflect/KProperty.kt:3952	kotlin.reflect.KMutableProperty2	interface	expect	D,E,V	type-contract	Dynamic member access requires a statically known receiver and signature				
+4757	commonMain/kotlin/reflect/KProperty.kt:657	kotlin.reflect.KProperty	interface	expect	out V	type-signature					
+4758	commonMain/kotlin/reflect/KProperty.kt:1028	kotlin.reflect.KProperty0	interface	expect	out V	type-signature					
+4759	commonMain/kotlin/reflect/KProperty.kt:1738	kotlin.reflect.KProperty1	interface	expect	T,out V	type-contract	Dynamic member access requires a statically known receiver and signature				
+4760	commonMain/kotlin/reflect/KProperty.kt:3380	kotlin.reflect.KProperty2	interface	expect	D,E,out V	type-contract	Dynamic member access requires a statically known receiver and signature				
+4761	commonMain/kotlin/reflect/KType.kt:445	kotlin.reflect.KType	interface	expect		type-signature		kotlin.io.println(Boolean)	"true\n"	"true\n"	2bed4c36fb617d3d14b75d922bda5a6dc65bd45e82c121ca93ec40de2981b35c
+4762	commonMain/kotlin/reflect/KTypeParameter.kt:517	kotlin.reflect.KTypeParameter	interface	common		type-signature					
+4763	commonMain/kotlin/collections/Sequence.kt:950	kotlin.sequences.Sequence	interface	common	out T	type-signature					
+4764	commonMain/kotlin/text/Appendable.kt:402	kotlin.text.Appendable	interface	expect		type-signature					
+4765	commonMain/kotlin/text/regex/MatchResult.kt:762	kotlin.text.MatchGroupCollection	interface	common		type-rustc	E0425: cannot find type `__KrsMatch` in this scope				
+4766	commonMain/kotlin/text/regex/MatchResult.kt:1361	kotlin.text.MatchNamedGroupCollection	interface	common		type-lowering	Unsupported type kotlin.text.MatchNamedGroupCollection				
+4767	commonMain/kotlin/text/regex/MatchResult.kt:2056	kotlin.text.MatchResult	interface	common		type-rustc	E0425: cannot find type `__KrsMatch` in this scope				
+4768	commonMain/kotlin/text/unicode/CodePointIteration.kt:20500	kotlin.text.unicode.CodePointIndexedIterator	interface	common		type-signature					
+4769	commonMain/kotlin/text/unicode/CodePointIteration.kt:19549	kotlin.text.unicode.CodePointIterator	interface	common		type-signature					
+4770	commonMain/kotlin/text/unicode/CodePointIteration.kt:19155	kotlin.text.unicode.CodePointSequence	interface	common		type-signature					
+4771	commonMain/kotlin/time/Clock.kt:726	kotlin.time.Clock	interface	common		type-signature					
+4772	commonMain/kotlin/time/TimeSource.kt:10339	kotlin.time.ComparableTimeMark	interface	common		type-signature					
+4773	commonMain/kotlin/time/TimeSource.kt:6476	kotlin.time.TimeMark	interface	common		type-signature					
+4774	commonMain/kotlin/time/TimeSource.kt:845	kotlin.time.TimeSource	interface	common		type-signature					
+4775	commonMain/kotlin/Unit.kt:357	kotlin.Unit	object	expect		type-signature					
+4776	commonMain/kotlin/coroutines/CoroutineContextImpl.kt:5618	kotlin.coroutines.EmptyCoroutineContext	object	common		type-signature		kotlin.io.println(Boolean)	"true\n"	"true\n"	2a4dc315b576e195f9d424d16ebe4fa5bac599348126d03a74d4207401dcadd4
+4777	commonMain/kotlin/properties/Delegates.kt:324	kotlin.properties.Delegates	object	common		type-lowering	Unsupported type kotlin.properties.Delegates				
+4778	commonMain/kotlin/text/Typography.kt:317	kotlin.text.Typography	object	common		type-lowering	Unsupported type kotlin.text.Typography				

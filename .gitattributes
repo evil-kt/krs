@@ -1,0 +1,13 @@
+* text=auto
+krs text eol=lf
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.jar binary
+
+# A final tab represents an empty column in the verification tables.
+*.tsv text eol=lf whitespace=-blank-at-eol
+*.jsonl text eol=lf
+docs/stdlib-2.5.0/**/*.tsv linguist-generated=true
+docs/stdlib-2.5.0/**/*.jsonl linguist-generated=true
+stdlib/kotlin-2.5.0.tsv linguist-generated=true
+stdlib/verified/entries.jsonl linguist-generated=true

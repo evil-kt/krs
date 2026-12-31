@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "package": "rs.shelf",
+  "source": "api.rs",
+  "types": [
+    {"name":"Book","kind":"OWNED"},
+    {"name":"SharedBook","kind":"RC"},
+    {"name":"Position","kind":"OWNED"}
+  ],
+  "functions": [
+    {"name":"fresh","rust":"fresh","parameters":[],"result":{"type":"Book","mode":"MOVE"}},
+    {"name":"title","rust":"title","parameters":[{"type":"Book","mode":"READ"}],"result":{"type":"String","mode":"READ","from":0}},
+    {"name":"advance","rust":"advance","parameters":[{"type":"Book","mode":"MUT"},{"type":"Long","mode":"COPY"}],"result":{"type":"Book","mode":"MUT","from":0}},
+    {"name":"checkRead","rust":"check_read","parameters":[{"type":"Book","mode":"READ"},{"type":"Long","mode":"COPY"}],"result":{"type":"Unit","mode":"COPY"}},
+    {"name":"checkTitle","rust":"check_title","parameters":[{"type":"String","mode":"READ"}],"result":{"type":"Unit","mode":"COPY"}},
+    {"name":"finish","rust":"finish","parameters":[{"type":"Book","mode":"MOVE"}],"result":{"type":"Unit","mode":"COPY"}},
+    {"name":"updateBoth","rust":"update_both","parameters":[{"type":"Book","mode":"MUT"},{"type":"Book","mode":"MUT"}],"result":{"type":"Unit","mode":"COPY"}},
+    {"name":"retain","rust":"retain","parameters":[{"type":"String","mode":"STATIC"}],"result":{"type":"Unit","mode":"COPY"}},
+    {"name":"share","rust":"share","parameters":[{"type":"Book","mode":"MOVE"}],"result":{"type":"SharedBook","mode":"MOVE"}},
+    {"name":"cloneShared","rust":"clone_shared","parameters":[{"type":"SharedBook","mode":"READ"}],"result":{"type":"SharedBook","mode":"MOVE"}},
+    {"name":"position","rust":"position","parameters":[{"type":"SharedBook","mode":"READ"}],"result":{"type":"Position","mode":"MOVE"}},
+    {"name":"setRead","rust":"set_read","parameters":[{"type":"Position","mode":"READ"},{"type":"Long","mode":"COPY"}],"result":{"type":"Unit","mode":"COPY"}},
+    {"name":"checkShared","rust":"check_shared","parameters":[{"type":"SharedBook","mode":"READ"},{"type":"Long","mode":"COPY"}],"result":{"type":"Unit","mode":"COPY"}}
+  ]
+}

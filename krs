@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -z "${JAVA_HOME:-}" ] && [ -x /usr/libexec/java_home ]; then
+    JAVA_HOME=$(/usr/libexec/java_home -v 21)
+    export JAVA_HOME
+fi
+"$root/gradlew" -p "$root" -q :compiler:installDist >&2
+exec "$root/compiler/build/install/krs/bin/krs" "$@"

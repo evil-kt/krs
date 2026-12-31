@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "source": "meter.rs",
+  "package": "rs.meter",
+  "types": [{"name":"Handle","kind":"RC"}],
+  "functions": [
+    {"name":"share","rust":"share","parameters":[{"type":"Int","mode":"COPY"}],"result":{"type":"Handle","mode":"MOVE"}},
+    {"name":"duplicate","rust":"duplicate","parameters":[{"type":"Handle","mode":"READ"}],"result":{"type":"Handle","mode":"MOVE"}},
+    {"name":"value","rust":"value","parameters":[{"type":"Handle","mode":"READ"}],"result":{"type":"Int","mode":"COPY"}},
+    {"name":"copies","rust":"copies","parameters":[{"type":"Handle","mode":"READ"}],"result":{"type":"Int","mode":"COPY"}}
+  ]
+}

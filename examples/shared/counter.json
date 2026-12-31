@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "package": "rs.counter",
+  "source": "counter.rs",
+  "types": [{"name":"Counter","kind":"RC"}],
+  "functions": [
+    {"name":"share","rust":"share","parameters":[{"type":"Int","mode":"COPY"}],"result":{"type":"Counter","mode":"MOVE"}},
+    {"name":"cloneShared","rust":"clone_shared","parameters":[{"type":"Counter","mode":"READ"}],"result":{"type":"Counter","mode":"MOVE"}},
+    {"name":"increment","rust":"increment","parameters":[{"type":"Counter","mode":"READ"},{"type":"Int","mode":"COPY"}],"result":{"type":"Unit","mode":"COPY"}},
+    {"name":"pages","rust":"pages","parameters":[{"type":"Counter","mode":"READ"}],"result":{"type":"Int","mode":"COPY"}}
+  ]
+}

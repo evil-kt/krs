@@ -1,0 +1,44 @@
+[package]
+name = "mixed-shelf"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+default = []
+bonus = ["scoring/bonus"]
+
+[dependencies]
+scoring = { path = "score", package = "shelf-score" }
+
+[build-dependencies]
+krs-build = { path = "../../cargo/krs-build" }
+
+[package.metadata.krs]
+package = "rs.shelf"
+sources = ["kotlin"]
+
+[package.metadata.krs.imports]
+Book = "crate::catalog::Book"
+addPages = "crate::catalog::Book::advance"
+title = "crate::catalog::Book::title"
+label = "crate::catalog::label"
+consume = "crate::catalog::consume"
+defaultScore = "scoring::score"
+identity = "crate::catalog::identity::<i32>"
+samples = "crate::catalog::samples"
+maybe = "crate::catalog::maybe"
+audit = "crate::catalog::audit"
+copyHandle = "crate::catalog::copy_handle"
+
+[package.metadata.krs.exports]
+"shelf.progress" = "fn progress(book: &mut Book, amount: i32) -> i32"
+"shelf.heading" = "fn heading(book: &Book) -> &str"
+"shelf.report" = "fn report(book: &Book) -> Report"
+"shelf.chosen" = "fn chosen(flag: bool) -> Option<i32>"
+"shelf.adjust" = "fn adjust(amount: i32) -> i32"
+"shelf.owned" = "fn owned(book: &Book) -> String"
+"shelf.duplicate" = "fn duplicate(book: &std::rc::Rc<Book>) -> std::rc::Rc<Book>"
+
+[package.metadata.krs.records]
+"shelf.Report" = { name = "Report", fields = { pages = "i32", bytes = "i32" } }
