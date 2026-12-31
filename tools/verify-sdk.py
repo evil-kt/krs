@@ -16,6 +16,8 @@ with tempfile.TemporaryDirectory(prefix="krs clean ") as raw:
     with tarfile.open(archive) as tar:
         tar.extractall(folder, filter="data")
     home = folder / "krs"
+    if (home / "LICENSE").read_bytes() != (root / "LICENSE").read_bytes():
+        sys.exit("SDK license differs from the repository license")
     for line in (home / "SHA256SUMS").read_text().splitlines():
         hash, name = line.split("  ", 1)
         if hashlib.sha256((home / name).read_bytes()).hexdigest() != hash:

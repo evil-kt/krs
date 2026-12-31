@@ -191,3 +191,7 @@ python3 tools/test-interop.py
 ```
 
 全套测试需要 Cargo、rustc 和 rustfmt。Gradle 组合构建直接使用相邻 kCore。首次解析依赖需要网络，缓存齐全可加 `--offline`。位置不同可传 `-PkcoreDir=/path/to/kCore`。报告位于 `compiler/build/reports/tests/test/index.html` 和 `experiments/build/reports/tests/test/index.html`。
+
+## 许可证
+
+krs 采用 [Apache License 2.0](LICENSE)。第三方代码保留各自的许可证与版权声明，详见 [Kotlin 标准库](stdlib/upstream/) 和 [libm](stdlib/rust/libm/LICENSE.txt)。

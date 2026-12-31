@@ -16,6 +16,7 @@ dependencies {
 application {
     applicationName = "krs"
     mainClass.set("dev.evilkt.krs.cli.MainKt")
+    applicationDistribution.from(rootProject.file("LICENSE"))
     // Keep Nightly optional. Build the host-specific wrapper only for --ast.
     applicationDistribution.from(rootProject.file("cargo/krs-rustc")) {
         include("src/**", "Cargo.*", "build.rs", "rust-toolchain.toml")
